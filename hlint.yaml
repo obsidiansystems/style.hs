@@ -108,9 +108,6 @@
   - name: [RecordWildCards, NamedFieldPuns]
     within: []
     message: 'STYLE.md: a binding site that does not name what it binds makes scoping hard to trace.'
-  - name: DeriveAnyClass
-    within: []
-    message: 'STYLE.md: it does not guarantee the methods get an implementation, which becomes a runtime crash.'
 
 # STYLE.md, "Imports". `**` rather than `*`: hlint maps `.` to `/` and matches
 # with glob semantics, so a single `*` would not match `Data.Text`.
@@ -300,7 +297,6 @@
   - -XMultiWayIf
   - -XNamedDefaults
   - -XNegativeLiterals
-  - -XNoDeriveAnyClass
   - -XNoNamedFieldPuns
   - -XNoRecordWildCards
   - -XNumericUnderscores

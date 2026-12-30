@@ -168,10 +168,6 @@ with the safety theme above.
   trace.
 - **No `NamedFieldPuns`.** It shadows existing names with differently-typed
   bindings, which makes type-checking an expression in your head much harder.
-- **No `DeriveAnyClass`.** It doesn't guarantee the methods get an
-  implementation, which becomes a runtime crash. It also clashes with
-  `GeneralizedNewtypeDeriving`, sometimes silently leaving derived instances
-  empty.
 
 ## Naming
 
