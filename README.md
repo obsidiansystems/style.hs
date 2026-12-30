@@ -258,7 +258,7 @@ adds on top, all of which a formatter is blind to:
 | `Data.Map.!` is partial, and so is `read` | `functions` restriction |
 | `decodeUtf8` is partial: use `decodeUtf8With lenientDecode` | `functions` restriction |
 | Don't use `undefined` | `functions` restriction |
-| No `RecordWildCards`, `NamedFieldPuns` or `DeriveAnyClass` | `extensions` restriction |
+| No `RecordWildCards` or `NamedFieldPuns` | `extensions` restriction |
 | Post-qualified imports, `import Data.Text qualified as T` | `modules`, `qualifiedStyle: post` |
 | The import alias table: `T`, `Map`, `Set`, `BS`, `LBS` | `modules`, `as:` |
 | Append with `<>`, not `++` | a custom `warn` rule |
